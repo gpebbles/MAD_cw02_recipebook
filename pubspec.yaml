@@ -1,0 +1,13 @@
+name: recipe_book
+description: A simple Recipe Book with navigation and favorites.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
